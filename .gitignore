@@ -1,0 +1,19 @@
+# Dependências e builds
+node_modules/
+dist/
+coverage/
+
+# Projetos nativos gerados (cada aluno gera com npx cap add android)
+android/
+ios/
+
+# Segredos: NUNCA versionar
+.env
+.env.*
+!.env.example
+google-services.json
+
+# Editor e sistema
+.DS_Store
+Thumbs.db
+*.log

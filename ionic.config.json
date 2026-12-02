@@ -1,0 +1,5 @@
+{
+  "name": "rotacerta-app",
+  "integrations": { "capacitor": {} },
+  "type": "vue-vite"
+}
