@@ -1,3 +1,6 @@
 {
-  "recommendations": ["Vue.volar", "ionic.ionic"]
+  "recommendations": [
+    "Vue.volar",
+    "Webnative.webnative"
+  ]
 }

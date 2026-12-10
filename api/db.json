@@ -1,9 +1,45 @@
 {
   "pedidos": [
-    { "id": "1", "cliente": "Padaria Bom Pão", "endereco": "Rua Visconde de Taunay, 730", "bairro": "Atiradores", "cep": "89203062", "status": "pendente" },
-    { "id": "2", "cliente": "Farmácia Central", "endereco": "Rua do Príncipe, 100", "bairro": "Centro", "cep": "89201000", "status": "em rota" },
-    { "id": "3", "cliente": "Mercado Costa", "endereco": "Rua XV de Novembro, 500", "bairro": "América", "cep": "89201600", "status": "entregue" },
-    { "id": "4", "cliente": "Livraria Página Um", "endereco": "Rua Blumenau, 220", "bairro": "Centro", "cep": "89204250", "status": "pendente" },
-    { "id": "5", "cliente": "Pet Shop Amigo Fiel", "endereco": "Rua Max Colin, 1500", "bairro": "América", "cep": "89204635", "status": "pendente" }
-  ]
+    {
+      "id": "1",
+      "cliente": "Padaria Bom Pão",
+      "endereco": "Rua Visconde de Taunay, 730",
+      "bairro": "Atiradores",
+      "cep": "89203062",
+      "status": "pendente"
+    },
+    {
+      "id": "2",
+      "cliente": "Farmácia Central",
+      "endereco": "Rua do Príncipe, 100",
+      "bairro": "Centro",
+      "cep": "89201000",
+      "status": "entregue"
+    },
+    {
+      "id": "3",
+      "cliente": "Mercado Costa",
+      "endereco": "Rua XV de Novembro, 500",
+      "bairro": "América",
+      "cep": "89201600",
+      "status": "entregue"
+    },
+    {
+      "id": "4",
+      "cliente": "Livraria Página Um",
+      "endereco": "Rua Blumenau, 220",
+      "bairro": "Centro",
+      "cep": "89204250",
+      "status": "pendente"
+    },
+    {
+      "id": "5",
+      "cliente": "Pet Shop Amigo Fiel",
+      "endereco": "Rua Max Colin, 1500",
+      "bairro": "América",
+      "cep": "89204635",
+      "status": "pendente"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
 }
