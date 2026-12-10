@@ -9,20 +9,8 @@
       "status": "pendente"
     },
     {
-      "id": "2",
-      "cliente": "Farmácia Central",
-      "endereco": "Rua do Príncipe, 100",
-      "bairro": "Centro",
-      "cep": "89201000",
-      "status": "entregue"
-    },
-    {
-      "id": "3",
-      "cliente": "Mercado Costa",
-      "endereco": "Rua XV de Novembro, 500",
-      "bairro": "América",
-      "cep": "89201600",
-      "status": "entregue"
+      "status": "entregue",
+      "id": "2"
     },
     {
       "id": "4",
@@ -39,6 +27,14 @@
       "bairro": "América",
       "cep": "89204635",
       "status": "pendente"
+    },
+    {
+      "cliente": "Café Central",
+      "endereco": "Rua das Flores, 123",
+      "bairro": "Centro",
+      "cep": "89201000",
+      "status": "pendente",
+      "id": "cXXJFTKzuwg"
     }
   ],
   "$schema": "./node_modules/json-server/schema.json"
